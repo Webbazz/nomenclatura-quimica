@@ -1,0 +1,228 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1498D2341E8E892000F4C86 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E892000F4C86 /* AppDelegate.swift */; };
+		1498D2371E8E892000F4C86 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1498D2361E8E892000F4C86 /* Assets.xcassets */; };
+		1498D23B1E8E892000F4C86 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1498D23A1E8E892000F4C86 /* Main.storyboard */; };
+		1498D23F1E8E892000F4C86 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1498D23E1E8E892000F4C86 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1498D2331E8E892000F4C86 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1498D2361E8E892000F4C86 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1498D23A1E8E892000F4C86 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		1498D23E1E8E892000F4C86 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		1498D2311E8E892000F4C86 /* Runner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1498D2321E8E892000F4C86 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1498D22F1E8E892000F4C86 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1498D2221E8E892000F4C86 = {
+			isa = PBXGroup;
+			children = (
+				1498D2341E8E892000F4C86 /* Runner */,
+				1498D2351E8E892000F4C86 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1498D2341E8E892000F4C86 /* Runner */ = {
+			isa = PBXGroup;
+			children = (
+				1498D2331E8E892000F4C86 /* AppDelegate.swift */,
+				1498D2361E8E892000F4C86 /* Assets.xcassets */,
+				1498D23A1E8E892000F4C86 /* Main.storyboard */,
+				1498D23E1E8E892000F4C86 /* LaunchScreen.storyboard */,
+				1498D2321E8E892000F4C86 /* Info.plist */,
+			);
+			path = Runner;
+			sourceTree = "<group>";
+		};
+		1498D2351E8E892000F4C86 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1498D2311E8E892000F4C86 /* Runner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1498D2301E8E892000F4C86 /* Runner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1498D2471E8E892000F4C86 /* Build configuration list for PBXNativeTarget "Runner" */;
+			buildPhases = (
+				1498D22D1E8E892000F4C86 /* Sources */,
+				1498D22F1E8E892000F4C86 /* Frameworks */,
+				1498D22E1E8E892000F4C86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Runner;
+			productName = Runner;
+			productReference = 1498D2311E8E892000F4C86 /* Runner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1498D2211E8E892000F4C86 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1510;
+				TargetAttributes = {
+					1498D2301E8E892000F4C86 = {
+						CreatedOnToolsVersion = 15.1;
+					};
+				};
+			};
+			buildConfigurationList = 1498D2241E8E892000F4C86 /* Build configuration list for PBXProject "Runner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = 1498D2221E8E892000F4C86;
+			productRefGroup = 1498D2351E8E892000F4C86 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1498D2301E8E892000F4C86 /* Runner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1498D22E1E8E892000F4C86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1498D2371E8E892000F4C86 /* Assets.xcassets in Resources */,
+				1498D23B1E8E892000F4C86 /* Main.storyboard in Resources */,
+				1498D23F1E8E892000F4C86 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1498D22D1E8E892000F4C86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1498D2341E8E892000F4C86 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1498D2421E8E892000F4C86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Runner/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.roman.nomenclaturaquimica;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1498D2431E8E892000F4C86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Runner/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.roman.nomenclaturaquimica;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1498D2451E8E892000F4C86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		1498D2461E8E892000F4C86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1498D2241E8E892000F4C86 /* Build configuration list for PBXProject "Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1498D2451E8E892000F4C86 /* Debug */,
+				1498D2461E8E892000F4C86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1498D2471E8E892000F4C86 /* Build configuration list for PBXNativeTarget "Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1498D2421E8E892000F4C86 /* Debug */,
+				1498D2431E8E892000F4C86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1498D2211E8E892000F4C86 /* Project object */;
+}

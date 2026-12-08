@@ -1,0 +1,8 @@
+[package]
+name = "nomenclatura-quimica"
+version = "0.1.0"
+edition = "2021"
+description = "Nomenclatura química en español: introduces 2 o 3 elementos con sus valencias y devuelve fórmula, nombre (tradicional, Stock y sistemática) y explicación paso a paso"
+license = "MIT"
+
+[dependencies]
